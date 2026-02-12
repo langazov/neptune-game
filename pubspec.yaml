@@ -1,0 +1,33 @@
+name: neptune_game
+description: "Neptune - A side-scrolling underwater submarine arcade game"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  flame: ^1.18.0
+  flame_audio: ^2.10.0
+  shared_preferences: ^2.3.3
+  flutter_riverpod: ^2.6.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/player/
+    - assets/images/enemies/
+    - assets/images/terrain/
+    - assets/images/ui/
+    - assets/images/effects/
+    - assets/audio/sfx/
+    - assets/audio/music/
